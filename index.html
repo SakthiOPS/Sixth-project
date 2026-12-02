@@ -1,0 +1,94 @@
+<!doctype html>
+<html lang="en"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>DIGI MASTER | Academy Dashboard</title>
+<link rel="icon" href="assets/favicon.svg"><link rel="stylesheet" href="css/style.css">
+</head><body>
+<section id="auth" class="auth"><div class="auth-card">
+<img src="assets/logo.svg" class="auth-logo"><div class="tabs"><button class="active" data-role="academy">DIGI MASTER</button><button data-role="student">STUDENT</button></div>
+<h1 id="authTitle">Academy Login</h1><p id="authSub">Secure access to the DIGI MASTER dashboard</p>
+<form id="loginForm"><label>Username<input id="username" required autocomplete="username" placeholder="Enter your username"></label>
+<label>Password<input id="password" type="password" required autocomplete="new-password" placeholder="Create / enter password"></label>
+<div class="rules"><b>Password must include:</b><span>✓ First character must be uppercase</span><span>✓ At least one special character</span><span>✓ At least one number</span><span>✓ Minimum 8 characters</span></div>
+<div id="loginError" class="error"></div><button class="primary wide">Login to Dashboard →</button></form>
+<small>Use your own username and password. Follow the password rules above.</small><div class="mini">MDS <span>Digital Commerce</span> • inside the dashboard</div>
+</div></section>
+
+<div id="app" class="app hidden">
+<header class="mobile-top"><button id="menuBtn">☰</button><img src="assets/logo.svg"><button id="mobileLogout">↪</button></header>
+<aside class="sidebar">
+<div class="side-logo"><img src="assets/logo.svg"></div>
+<div class="profile"><div class="avatar">DM</div><div><b id="welcomeUser">AdminUser</b><small>Academy Admin</small></div></div>
+<nav class="side-nav">
+<button class="nav-item active" data-page="homePage">⌂ <span>Dashboard</span></button>
+<button class="nav-item" data-page="coursesPage">▣ <span>Courses</span></button>
+<button class="nav-item" data-page="enrollPage">✎ <span>Enrollment</span></button>
+<button class="nav-item" data-page="meetingsPage">◷ <span>Meetings</span></button>
+<button class="nav-item" data-page="commercePage">🛒 <span>MDS Commerce</span></button><button class="nav-item" data-page="adsPage">▶ <span>Video Ads</span></button>
+<button class="nav-item" data-page="paymentsPage">▤ <span>Transactions</span></button>
+</nav>
+<div class="side-bottom"><button id="logout">↪ Logout</button></div>
+</aside>
+
+<main class="main">
+<div class="topbar"><div><span class="eyebrow">DIGI MASTER ACADEMY</span><h2 id="pageTitle">Dashboard</h2></div><div class="top-actions"><span class="status">● System Online</span><button id="topLogout">Logout</button></div></div>
+
+<div id="homePage" class="page active-page">
+<section id="home" class="hero"><video autoplay loop playsinline class="hero-video"><source src="assets/academy-video.mp4" type="video/mp4"></video><div class="shade"></div>
+<button id="soundBtn" class="sound-btn" aria-label="Toggle video sound">🔊 Sound On</button><div class="hero-content"><span>● DIGI MASTER • IT TRAINING ACADEMY</span><h1>Learn Today.<br><em>Build Tomorrow.</em></h1><p>Practical training in Python, Java, Web Development, JavaScript and SQL with project-focused learning.</p><div><a class="primary" href="#courses">Explore Courses</a><a class="secondary" href="#enroll">Enroll Now</a></div></div></section>
+
+<section class="featured-ads">
+  <div class="featured-head"><div><span>FEATURED VIDEO ADS</span><h2>MDS Campaign Showcase</h2><p>Tap any ad to watch the original video with sound.</p></div>
+  <button class="view-all-ads" data-page="adsPage">View all ads →</button></div>
+  <div class="ad-strip">
+    <button class="ad-card mini" data-ad="1"><video muted loop playsinline preload="metadata"><source src="assets/ads/ad-1.mp4" type="video/mp4"></video><div class="ad-overlay"><span>▶ PLAY</span><h3>Campaign 01</h3></div></button>
+    <button class="ad-card mini" data-ad="2"><video muted loop playsinline preload="metadata"><source src="assets/ads/ad-2.mp4" type="video/mp4"></video><div class="ad-overlay"><span>▶ PLAY</span><h3>Campaign 02</h3></div></button>
+    <button class="ad-card mini" data-ad="3"><video muted loop playsinline preload="metadata"><source src="assets/ads/ad-3.mp4" type="video/mp4"></video><div class="ad-overlay"><span>▶ PLAY</span><h3>Campaign 03</h3></div></button>
+    <button class="ad-card mini" data-ad="4"><video muted loop playsinline preload="metadata"><source src="assets/ads/ad-4.mp4" type="video/mp4"></video><div class="ad-overlay"><span>▶ PLAY</span><h3>Campaign 04</h3></div></button>
+  </div>
+</section>
+<div class="stats"><div><span>Active Courses</span><b>06</b></div><div><span>Enrollments</span><b id="statEnroll">24</b></div><div><span>Demo Meetings</span><b id="statMeet">08</b></div><div><span>Store Orders</span><b id="statOrders">12</b></div></div>
+<div class="dashboard-grid"><div class="panel"><div class="panel-head"><div><span>QUICK ACCESS</span><h3>Start from here</h3></div></div><div class="quick-grid">
+<button data-page="coursesPage">📚<b>Browse Courses</b><small>Explore programs</small></button>
+<button data-page="enrollPage">📝<b>New Enrollment</b><small>Register a student</small></button>
+<button data-page="meetingsPage">📅<b>Book Meeting</b><small>Schedule counseling</small></button>
+<button data-page="commercePage">🛍️<b>MDS Store</b><small>Shop products</small></button>
+</div></div>
+<div class="panel announcement"><span>ACADEMY UPDATE</span><h3>Learn. Practice. Build.</h3><p>Choose a course, enroll in a batch, book a demo or explore the MDS Digital Commerce store.</p></div></div>
+</div>
+
+<div id="coursesPage" class="page"><section id="courses" class="section page-section"><div class="head"><span>COURSES</span><h2>Choose Your Learning Path</h2><p>Focused courses with clear duration and fee.</p></div>
+<div class="grid">
+<article class="course"><div class="course-icon">🐍</div><h3>Python Programming</h3><p>Core Python, OOP, problem solving and mini projects.</p><div class="meta"><b>8 Weeks</b><strong>₹7,999</strong></div><button class="outline enroll" data-course="Python Programming">Enroll</button></article>
+<article class="course"><div class="course-icon">☕</div><h3>Java Programming</h3><p>Java fundamentals, OOP, collections and projects.</p><div class="meta"><b>10 Weeks</b><strong>₹9,999</strong></div><button class="outline enroll" data-course="Java Programming">Enroll</button></article>
+<article class="course"><div class="course-icon">🌐</div><h3>Web Development</h3><p>HTML, CSS, JavaScript and responsive websites.</p><div class="meta"><b>12 Weeks</b><strong>₹12,999</strong></div><button class="outline enroll" data-course="Web Development">Enroll</button></article>
+<article class="course"><div class="course-icon">🗄️</div><h3>SQL & Database</h3><p>Queries, joins, database design and practice.</p><div class="meta"><b>6 Weeks</b><strong>₹6,999</strong></div><button class="outline enroll" data-course="SQL & Database">Enroll</button></article>
+<article class="course"><div class="course-icon">⚡</div><h3>JavaScript</h3><p>DOM, events, validation and interactive apps.</p><div class="meta"><b>8 Weeks</b><strong>₹7,499</strong></div><button class="outline enroll" data-course="JavaScript">Enroll</button></article>
+<article class="course"><div class="course-icon">🚀</div><h3>Full Stack Development</h3><p>Complete frontend, backend concepts and SQL project.</p><div class="meta"><b>20 Weeks</b><strong>₹24,999</strong></div><button class="outline enroll" data-course="Full Stack Development">Enroll</button></article>
+</div></section></div>
+<div id="enrollPage" class="page"><section id="enroll" class="section page-section pale"><div class="head"><span>STUDENT ENROLLMENT</span><h2>Join DIGI MASTER</h2></div>
+<form id="enrollForm" class="form"><label>Student Name *<input name="name" required></label><label>Email *<input type="email" name="email" required></label>
+<label>Phone *<input name="phone" required></label><label>Course *<select id="courseSelect" name="course" required><option value="">Select course</option><option>Python Programming</option><option>Java Programming</option><option>Web Development</option><option>SQL & Database</option><option>JavaScript</option><option>Full Stack Development</option></select></label>
+<label>Learning Mode<select name="mode"><option>Offline</option><option>Online</option></select></label><label>Batch<select name="batch"><option>Morning</option><option>Afternoon</option><option>Evening</option></select></label>
+<label class="full">Requirement / Message<textarea name="message" rows="4"></textarea></label><div class="full row"><button class="primary">Submit Enrollment</button><span id="enrollMsg"></span></div></form></section></div>
+<div id="meetingsPage" class="page"><section id="meetings" class="section page-section"><div class="head"><span>COUNSELING</span><h2>Book a Demo Class</h2></div>
+<form id="meetingForm" class="form compact"><label>Student Name<input name="student" required></label><label>Date<input type="date" name="date" required></label><label>Time<input type="time" name="time" required></label><label>Mode<select name="type"><option>Online</option><option>Campus</option></select></label><label class="full">Purpose<input name="purpose" required placeholder="Course counseling / demo class"></label><div class="full"><button class="primary">Book Meeting</button></div></form></section></div>
+<div id="commercePage" class="page"><section id="commerce" class="section page-section commerce"><div class="head"><span>MDS DIGITAL COMMERCE</span><h2>Mini Store Inside Dashboard</h2><p>Six demo products with search, category, cart and checkout.</p></div>
+<div class="storebar"><input id="search" placeholder="Search products..."><select id="cat"><option>All</option><option>Accessories</option><option>Study</option><option>Tech</option></select><button id="cartBtn" class="cart">🛒 Cart <b id="count">0</b></button></div>
+<div id="products" class="products"></div>
+<div id="cartPanel" class="cartpanel hidden"><button id="closeCart" class="close">×</button><h3>Shopping Cart</h3><div id="cartItems"></div><div class="total"><span>Total</span><b id="total">₹0</b></div><button id="checkout" class="primary wide">Checkout & Create Transaction</button></div>
+</section></div>
+<div id="adsPage" class="page"><section class="section page-section ads-section"><div class="head"><span>MDS DIGITAL ADS</span><h2>Featured Campaigns</h2><p>Tap any campaign to watch its video advertisement.</p></div><div class="ad-grid">
+<button class="ad-card" data-ad="1"><video muted loop playsinline preload="metadata"><source src="assets/ads/ad-1.mp4" type="video/mp4"></video><div class="ad-overlay"><span>▶ PLAY AD</span><h3>MDS Digital Campaign</h3><p>Tap to watch</p></div></button>
+<button class="ad-card" data-ad="2"><video muted loop playsinline preload="metadata"><source src="assets/ads/ad-2.mp4" type="video/mp4"></video><div class="ad-overlay"><span>▶ PLAY AD</span><h3>Digital Growth</h3><p>Tap to watch</p></div></button>
+<button class="ad-card" data-ad="3"><video muted loop playsinline preload="metadata"><source src="assets/ads/ad-3.mp4" type="video/mp4"></video><div class="ad-overlay"><span>▶ PLAY AD</span><h3>Smart Business</h3><p>Tap to watch</p></div></button>
+<button class="ad-card" data-ad="4"><video muted loop playsinline preload="metadata"><source src="assets/ads/ad-4.mp4" type="video/mp4"></video><div class="ad-overlay"><span>▶ PLAY AD</span><h3>Brand Showcase</h3><p>Tap to watch</p></div></button>
+</div></section></div>
+<div id="adModal" class="ad-modal hidden"><div class="ad-modal-box"><button id="adClose" class="ad-close">×</button><div class="ad-modal-title"><span>FEATURED AD</span><h3 id="adTitle">MDS Digital Campaign</h3></div><video id="adPlayer" controls playsinline></video></div></div>
+<div id="paymentsPage" class="page"><section id="payments" class="section page-section pale"><div class="head"><span>TRANSACTIONS</span><h2>Payment Records</h2></div>
+<div class="table"><table><thead><tr><th>Student</th><th>Course</th><th>Amount</th><th>Method</th><th>Transaction ID</th><th>Status</th></tr></thead><tbody>
+<tr><td>Arun Kumar</td><td>Python Programming</td><td>₹7,999</td><td>UPI</td><td>DM10021</td><td><i class="paid">Paid</i></td></tr>
+<tr><td>Priya S</td><td>Web Development</td><td>₹12,999</td><td>Card</td><td>DM10022</td><td><i class="pending">Pending</i></td></tr>
+</tbody></table></div></section></div>
+</main></div>
+<script src="js/app.js"></script></body></html>

@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 230">
+<rect width="760" height="230" rx="18" fill="#fff"/>
+<g transform="translate(82 18)">
+  <path d="M0 165V70c0-42 32-70 76-70 31 0 55 12 70 31-19 1-36 7-51 18-8-12-20-18-35-18-22 0-37 15-37 39v95H0z" fill="#ff8a00"/>
+  <path d="M73 165V88c0-38 27-66 65-66 31 0 51 13 65 34 9-13 24-23 43-28l28-8-18 28c-10 15-13 30-11 44l-18 29c-7-6-12-14-15-23-6-18-17-30-34-30-18 0-30 13-30 33v64H73z" fill="#050505"/>
+  <path d="M207 24l35-10-17 29z" fill="#ff8a00"/>
+  <path d="M162 22c-15-8-30-10-45-6 16 7 29 17 38 31z" fill="#d7d7d7"/>
+</g>
+<path d="M78 185H682" stroke="#111" stroke-width="5"/>
+<text x="78" y="218" font-family="Arial,Helvetica,sans-serif" font-size="34" font-weight="900" fill="#111">MDS</text>
+<text x="178" y="218" font-family="Arial,Helvetica,sans-serif" font-size="34" font-weight="900" fill="#f28700">DIGITAL</text>
+<text x="365" y="218" font-family="Arial,Helvetica,sans-serif" font-size="34" font-weight="900" fill="#111">HUB</text>
+<text x="544" y="218" font-family="Arial,Helvetica,sans-serif" font-size="20" font-weight="800" fill="#111">PVT LTD</text>
+</svg>
